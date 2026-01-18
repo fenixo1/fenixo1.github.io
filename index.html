@@ -1,0 +1,19 @@
+---
+layout: default
+title: Home
+---
+<h1>Latest Posts</h1>
+
+<ul class="post-list">
+  {% for post in site.posts %}
+  <li>
+    <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+    <time>{{ post.date | date: "%B %d, %Y" }}</time>
+    <p class="excerpt">{{ post.excerpt | strip_html | truncate: 150 }}</p>
+  </li>
+  {% endfor %}
+</ul>
+
+{% if site.posts.size == 0 %}
+<p>No posts yet. Check back soon!</p>
+{% endif %}

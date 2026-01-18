@@ -1,0 +1,14 @@
+# Site settings
+title: Fenixo1's Blog
+description: Welcome to my blog - videos, thoughts, and more
+author: fenixo1
+baseurl: ""
+url: "https://fenixo1.github.io"
+
+# Build settings
+markdown: kramdown
+permalink: /:title/
+
+# Social links (update these with your actual links)
+youtube: https://youtube.com/@fenixo1
+github: https://github.com/fenixo1
